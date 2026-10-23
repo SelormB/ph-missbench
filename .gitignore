@@ -13,3 +13,4 @@ paper/ieee/*.aux
 paper/ieee/*.log
 paper/ieee/*.out
 paper/ieee/*.blg
+paper/docx_blocks.json
