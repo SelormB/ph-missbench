@@ -1,4 +1,4 @@
-> **Status: v1.0.0-draft (2026-10-10).** Natality tasks frozen (`tasks-frozen-v1.0`); standard-track baselines complete; preprint in preparation. Repository: https://github.com/SelormBuaka/ph-missbench
+> **Status: v1.0.0-draft (2026-10-10).** Natality tasks frozen (`tasks-frozen-v1.0`); standard-track baselines complete; preprint in preparation. Repository: https://github.com/SelormB/ph-missbench
 
 # PH-MissBench
 

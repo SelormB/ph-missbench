@@ -40,12 +40,12 @@ The study used only openly available human data that were originally located at:
 
 **Data Availability Statement:**
 ```
-All data used are publicly available. The underlying records are the NCHS Natality Public Use Files for 2022-2024 (https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm), used under the NCHS data-use restrictions and not redistributed. Code, task definitions, split manifests, the missingness audit, and baseline results are available at https://github.com/SelormBuaka/ph-missbench under MIT (code) and CC BY 4.0 (other materials) licenses; the scripts there rebuild the benchmark tasks from the NCHS files.
+All data used are publicly available. The underlying records are the NCHS Natality Public Use Files for 2022-2024 (https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm), used under the NCHS data-use restrictions and not redistributed. Code, task definitions, split manifests, the missingness audit, and baseline results are available at https://github.com/SelormB/ph-missbench under MIT (code) and CC BY 4.0 (other materials) licenses; the scripts there rebuild the benchmark tasks from the NCHS files.
 ```
 
 **Data Availability Links:**
 ```
-https://github.com/SelormBuaka/ph-missbench
+https://github.com/SelormB/ph-missbench
 https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm
 ```
 
